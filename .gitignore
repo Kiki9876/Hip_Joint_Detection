@@ -205,3 +205,36 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# === 自訂：大型檔 / 環境 / 資料集 / 重複副本 ===
+**/tf_env*/
+**/venv/
+**/.venv/
+**/env/
+
+# 模型權重與檢查點
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.pb
+*.tflite
+
+# 原生/編譯後二進位（Windows/Linux/macOS）
+*.dll
+*.pyd
+*.so
+*.dylib
+*.a
+*.lib
+
+# 資料/資料集與大型壓縮檔（可依需要調整）
+dataset/
+datasets/
+data/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
